@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Drive Direct</string>
+    <string name="toolbar_title">GdDirectDownloadLinkGenerator</string>
+    <string name="hint_drive_link">Paste Google Drive link here…</string>
+    <string name="hint_direct_link">Direct download link will appear here</string>
+    <string name="btn_paste">PASTE</string>
+    <string name="btn_create_link">CREATE LINK</string>
+    <string name="btn_copy">COPY</string>
+    <string name="action_clear">Clear</string>
+    <string name="msg_pasted">Link pasted</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_copied">Direct link copied</string>
+    <string name="msg_nothing_to_copy">Create a direct link first</string>
+    <string name="msg_link_created">Direct download link created</string>
+    <string name="msg_cleared">Cleared</string>
+    <string name="err_empty_link">Please paste or enter a Google Drive link</string>
+    <string name="err_folder_link">Google Drive folder links cannot be converted to direct file downloads</string>
+    <string name="err_invalid_link">Invalid Google Drive link. Please paste a valid file link.</string>
+    <string name="clip_label_direct_link">Google Drive Direct Download Link</string>
+    <string name="cd_input_link">Google Drive link input field</string>
+    <string name="cd_output_link">Generated direct download link</string>
+    <string name="action_history">History</string>
+    <string name="history_title">Recent History</string>
+    <string name="history_title_count">Recent History (%1$d)</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_empty">No saved links yet. Generated direct download links will appear here.</string>
+    <string name="history_clear_dialog_title">Clear all history?</string>
+    <string name="history_clear_dialog_message">This will remove all saved direct download links from your local history.</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete_all">Delete All</string>
+    <string name="msg_history_deleted">Removed from history</string>
+    <string name="msg_history_cleared">History cleared</string>
+    <string name="msg_history_loaded">Loaded link from history</string>
+    <string name="cd_copy_history_item">Copy direct download link</string>
+    <string name="cd_delete_history_item">Delete from history</string>
+    <string name="history_file_id_format">File ID: %1$s</string>
+</resources>

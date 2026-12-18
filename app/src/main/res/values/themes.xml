@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorPrimaryVariant">@color/color_primary_dark</item>
+        <item name="colorOnPrimary">@color/color_white</item>
+        <item name="colorSecondary">@color/color_accent</item>
+        <item name="colorOnSecondary">@color/color_white</item>
+        <item name="colorControlActivated">@color/color_accent</item>
+        <item name="colorControlNormal">@color/color_accent</item>
+        <item name="colorControlHighlight">@color/color_button_ripple</item>
+        <item name="android:windowBackground">@color/color_surface</item>
+        <item name="android:statusBarColor">@color/color_primary_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Widget.DriveDirect.ActionButton" parent="Widget.Material3.Button.ElevatedButton">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textColor">@color/color_button_text</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="backgroundTint">@color/color_button_bg</item>
+        <item name="rippleColor">@color/color_button_ripple</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="elevation">2dp</item>
+    </style>
+</resources>

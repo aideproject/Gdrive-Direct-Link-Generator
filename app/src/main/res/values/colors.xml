@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_primary">#3F51B5</color>
+    <color name="color_primary_dark">#303F9F</color>
+    <color name="color_accent">#FF4081</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_white">#FFFFFF</color>
+    <color name="color_button_bg">#DCDCDC</color>
+    <color name="color_button_ripple">#BDBDBD</color>
+    <color name="color_button_text">#1A1A1A</color>
+    <color name="color_text_input">#111111</color>
+    <color name="color_text_output">#5F5F5F</color>
+    <color name="color_text_hint">#8A8A8A</color>
+    <color name="color_error">#D32F2F</color>
+    <color name="color_history_card_bg">#F7F8FC</color>
+    <color name="color_history_card_stroke">#E2E5F1</color>
+    <color name="color_divider">#E6E6E6</color>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Drive Direct",
+  "description": "A clean Java and XML utility to paste Google Drive sharing links, generate direct download URLs, and copy them with one tap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
